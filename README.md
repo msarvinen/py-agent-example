@@ -11,7 +11,7 @@
 
 ```bash
 git clone https://github.com/msarvinen/py-agent-example
-cd project-name
+cd py-agent-example
 uv venv
 source .venv/bin/activate
 uv sync
